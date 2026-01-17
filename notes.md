@@ -1,0 +1,3 @@
+stylish ring with in-built distress signal, button based (Might be prone to misfiring, Unless it is for a long duration, perhaps 30 seconds), or based on measured heart rate (Displays skills in biomedical engineering)
+Upon activation, a signal is sent to registered informants and active tracking is enabled for 24-48 hours (Will require partnership with a satellite host)
+Subscription based payment system.
